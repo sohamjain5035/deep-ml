@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 5 problems · 0 labs · 0 math · 0 intuition
+**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Implement LayerNorm from Scratch](https://www.deep-ml.com/problems/908) | easy | 2026-12-19 | [solution](problems/0908-implement-layernorm-from-scratch) |
 | [Backpropagate Through the Batch Normalizing Transform](https://www.deep-ml.com/problems/2445) | medium | 2026-12-19 | [solution](problems/2445-backpropagate-through-the-batch-normalizing-transform) |
+| [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-20 | [solution](problems/0151-dropout-layer) |
 | [Implement BatchNorm2d from Scratch (training mode)](https://www.deep-ml.com/problems/902) | medium | 2026-12-19 | [solution](problems/0902-implement-batchnorm2d-from-scratch-training-mode) |
 | [Principal Component Analysis (PCA) Implementation](https://www.deep-ml.com/problems/19) | medium | 2026-12-19 | [solution](problems/0019-principal-component-analysis-pca-implementation) |
 | [SVD of a 2x2 Matrix](https://www.deep-ml.com/problems/28) | hard | 2026-12-19 | [solution](problems/0028-svd-of-a-2x2-matrix) |
